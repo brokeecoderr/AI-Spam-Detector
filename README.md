@@ -98,6 +98,6 @@ Limitations
 
 Author
 
-[Your Name]
+Anurag Yadav
 
 Computer Science and Machine Learning Enthusiast
